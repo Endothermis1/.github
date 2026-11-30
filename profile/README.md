@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/endothermis-%23FF5A1F?style=for-the-badge&labelColor=0C0C0D&color=0C0C0D">
-  <img alt="Endothermis" src="https://img.shields.io/badge/endothermis-%23FF5A1F?style=for-the-badge&labelColor=0C0C0D&color=0C0C0D">
-</picture>
+<img src="./endothermis-wordmark.svg" alt="endothermis" height="32">
 
 ### Build things that talk to LinkedIn. Apply to jobs without the grind.
 
