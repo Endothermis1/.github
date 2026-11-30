@@ -1,10 +1,12 @@
 # Endothermis
 
-We build tools that give software direct access to LinkedIn — search, messaging, invitations, posts, and the full network graph — through a single API key.
+Endothermis is an AI-powered job application platform that automates resume tailoring, cover letters, and application tracking — so you spend time on interviews, not paperwork.
+
+---
 
 ### Linkkey
 
-**One API key = one LinkedIn account.** REST and MCP, 80+ tools, zero scraping.
+**One API key = one LinkedIn account.** A REST and MCP API with 80+ tools for search, messaging, invitations, posts, and the full network graph. Zero scraping.
 
 | SDK | Install |
 |---|---|
@@ -21,4 +23,4 @@ const result = await lk.waitForJob(
 );
 ```
 
-Find people, read profiles, send messages, search posts, queue outreach, monitor for new results — from your app or your agent.
+Find people, read profiles, send messages, search posts, queue outreach, and monitor for new results — from your app or your agent.
